@@ -244,6 +244,7 @@ The expected files and their structure are described in [`dataset/README.md`](da
 
 - **Seeds:** 42 for the locked test split and inner folds; 42–46 for the five outer repeats.
 - **Environment:** Python 3.10, Windows 11. Temporal networks use a CUDA GPU when available.
+- **Rerun check:** a complete second run of notebooks 02–05 with the same data gave identical result tables, except for measured computation times.
 - **Fonts:** figures are drawn in Times New Roman, which must be installed.
 
 ---

@@ -1,5 +1,5 @@
 finding_id,notebook,section,finding,evidence,implication
-F2.1,02,1,Behavioural descriptors associated with the label: 55 of 90 before and 30 after control for the two quality rates; median |ρ| 0.34 → 0.20.,Table 2.1; Figure 2.1,Discrimination is reported together with quality-only references and in quality-matched pairs (NB03, NB05).
+F2.1,02,1,Behavioural descriptors associated with the label: 55 of 90 before and 30 after control for the two quality rates; median |ρ| 0.34 → 0.20.,Table 2.1; Figure 2.1,"Discrimination is reported together with quality-only references and in quality-matched pairs (NB03, NB05)."
 F2.2,02,2,Behavioural dependence is monotone: 3 of 90 behavioural descriptors are significant by dCor only (technical: 15 of 31); rank agreement of dCor and |ρ| = 0.85.,Table 2.2,Additive linear models are adequate; non-monotone components are not needed.
 F2.3,02,4,"Probe attribution: quality 24.0 %, technical 3.5 % of total mean |SHAP|; interactions 18.6 % of the behavioural probe; Kendall's W = 0.40.","Tables 2.4, 2.5; Figure 2.2",Main-effect models suffice; importance rankings are unstable and need bootstrap intervals.
 F2.4,02,5,69 correlated clusters among 149 descriptors; 15 rank-duplicate descriptors; 28 PCs carry 95 % of behavioural variance.,"Tables 2.6, 2.7",Shrinkage or component models; importance reported per cluster.
