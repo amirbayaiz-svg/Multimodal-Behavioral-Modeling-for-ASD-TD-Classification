@@ -112,43 +112,21 @@ D2 and D3 carry the same values, as do D9 and D10, because each underlying indic
 
 ### Six-phase protocol
 
-```mermaid
-flowchart LR
-    F1["👁️ F1<br/>Steady object<br/>40 s"] --> F2["🔊 F2<br/>Name call<br/>10 s"]
-    F2 --> F3["↔️ F3<br/>Object tracking<br/>40 s"]
-    F3 --> F4["🔊 F4<br/>Name call<br/>10 s"]
-    F4 --> F5["🎈 F5<br/>Balloon popping<br/>35 s"]
-    F5 --> F6["🎬 F6<br/>Animated video<br/>114 s"]
-```
+<p align="center">
+  <img src="figures/scheme_1_protocol.svg" width="820" alt="Six-phase protocol: F1 steady object 40 s, F2 name call 10 s, F3 object tracking 40 s, F4 name call 10 s, F5 balloon popping 35 s, F6 animated video 114 s">
+</p>
 
 ### From recordings to evaluation
 
-```mermaid
-flowchart TB
-    R["Synchronised recordings<br/>gaze · head pose · face · stimulus events"] --> D["Session descriptors<br/>224 columns → 149 descriptors"]
-    R --> S["Temporal sequences<br/>160 bins × 14 channels"]
-    D --> B["Behavioural (90)<br/>main input"]
-    D --> Q["Quality (28) and technical (31)<br/>control input"]
-    B --> P
-    Q --> P
-    S --> P["Fitted inside training folds only<br/>filtering · imputation · scaling · tuning"]
-    P --> M1["Tabular models<br/>logistic regression, SVM, trees,<br/>XGBoost, LightGBM, FT-Transformer"]
-    P --> M2["Temporal models<br/>ResNet-1D, BiLSTM,<br/>Transformer, InceptionTime"]
-    M1 --> E["Discrimination · calibration · paired tests<br/>permutation test · quality-matched pairs"]
-    M2 --> E
-```
+<p align="center">
+  <img src="figures/scheme_2_pipeline.svg" width="820" alt="Pipeline from synchronised recordings through descriptors and sequences to models and evaluation">
+</p>
 
 ### Evaluation without leakage
 
-```mermaid
-flowchart TB
-    A["99 children · 96 identity groups"] --> L["🔒 Locked test set<br/>26 children (13 ASD, 13 TD)"]
-    A --> V["Development set<br/>73 children (39 ASD, 34 TD)"]
-    V --> N["Nested group cross-validation<br/>5 repeats × 5 outer folds, 4 inner folds"]
-    N --> C["Configurations frozen"]
-    C --> L
-    C --> F["Repeated group cross-validation<br/>all 99 children, 5 × 5 folds"]
-```
+<p align="center">
+  <img src="figures/scheme_3_evaluation.svg" width="820" alt="Evaluation design with a locked test set, nested cross-validation and repeated cross-validation">
+</p>
 
 - Children who may be the same person share an **identity group**, which is never split between training and evaluation.
 - Every fitted step (filtering, median imputation, scaling, hyperparameter selection) uses the training part only.
@@ -207,7 +185,7 @@ These counts describe the full cohort. In modelling, the same rules are fitted i
 ├── artifacts/
 │   ├── tables/                 aggregated result tables
 │   └── trials/                 configurations selected in the inner folds
-└── figures/                    figures 1–8 and S1–S4, S7–S9
+└── figures/                    figures 1–8 and S1–S4, S7–S9, README schemes
 ```
 
 ### Notebooks

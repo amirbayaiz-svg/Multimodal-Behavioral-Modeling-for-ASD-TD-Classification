@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Six-phase protocol</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606A"/></marker></defs>
+<rect width="1000" height="120" rx="10" fill="#FFFFFF"/>
+<path d="M155 60 L178 60" fill="none" stroke="#57606A" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M320 60 L343 60" fill="none" stroke="#57606A" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M485 60 L508 60" fill="none" stroke="#57606A" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M650 60 L673 60" fill="none" stroke="#57606A" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M815 60 L838 60" fill="none" stroke="#57606A" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="15" y="20" width="140" height="80" rx="9" fill="#E3F0F9" stroke="#0072B2" stroke-width="1.8"/>
+<text x="85.0" y="44.5" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2328">F1</text>
+<text x="85.0" y="65.5" text-anchor="middle" font-size="15" fill="#1F2328">Steady object</text>
+<text x="85.0" y="86.5" text-anchor="middle" font-size="15" fill="#1F2328">40 s</text>
+<rect x="180" y="20" width="140" height="80" rx="9" fill="#FCEBDD" stroke="#D55E00" stroke-width="1.8"/>
+<text x="250.0" y="44.5" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2328">F2</text>
+<text x="250.0" y="65.5" text-anchor="middle" font-size="15" fill="#1F2328">Name call</text>
+<text x="250.0" y="86.5" text-anchor="middle" font-size="15" fill="#1F2328">10 s</text>
+<rect x="345" y="20" width="140" height="80" rx="9" fill="#E3F0F9" stroke="#0072B2" stroke-width="1.8"/>
+<text x="415.0" y="44.5" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2328">F3</text>
+<text x="415.0" y="65.5" text-anchor="middle" font-size="15" fill="#1F2328">Object tracking</text>
+<text x="415.0" y="86.5" text-anchor="middle" font-size="15" fill="#1F2328">40 s</text>
+<rect x="510" y="20" width="140" height="80" rx="9" fill="#FCEBDD" stroke="#D55E00" stroke-width="1.8"/>
+<text x="580.0" y="44.5" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2328">F4</text>
+<text x="580.0" y="65.5" text-anchor="middle" font-size="15" fill="#1F2328">Name call</text>
+<text x="580.0" y="86.5" text-anchor="middle" font-size="15" fill="#1F2328">10 s</text>
+<rect x="675" y="20" width="140" height="80" rx="9" fill="#E0F3EC" stroke="#009E73" stroke-width="1.8"/>
+<text x="745.0" y="44.5" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2328">F5</text>
+<text x="745.0" y="65.5" text-anchor="middle" font-size="15" fill="#1F2328">Balloon popping</text>
+<text x="745.0" y="86.5" text-anchor="middle" font-size="15" fill="#1F2328">35 s</text>
+<rect x="840" y="20" width="140" height="80" rx="9" fill="#F7E8F0" stroke="#A8487D" stroke-width="1.8"/>
+<text x="910.0" y="44.5" text-anchor="middle" font-size="17" font-weight="600" fill="#1F2328">F6</text>
+<text x="910.0" y="65.5" text-anchor="middle" font-size="15" fill="#1F2328">Animated video</text>
+<text x="910.0" y="86.5" text-anchor="middle" font-size="15" fill="#1F2328">114 s</text>
+</svg>
