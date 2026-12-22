@@ -1,0 +1,73 @@
+run_id: run01
+seed: 42
+
+paths:
+  repository_root: "src"                       # analysis_tools package used for raw-stream parsing (notebook 01)
+  raw_data_dir: "dataset/raw"                 # raw session streams; restricted, not distributed
+  submitted_feature_table: "dataset/restricted/session_features_submitted.csv"   # restricted, not distributed
+
+task:
+  unit: child
+  target: target_asd                          # 1 = ASD, 0 = TD
+  positive_label: ASD
+
+sequence:
+  n_bins: 160
+  n_channels: 14
+
+protocol:                                      # scheduled task durations of protocol pdf_v1
+  F1: {task: "Steady ball", scheduled_s: 40}
+  F2: {task: "Name call 1", scheduled_s: 10}
+  F3: {task: "Left-right tracking", scheduled_s: 40}
+  F4: {task: "Name call 2", scheduled_s: 10}
+  F5: {task: "Balloon popping", scheduled_s: 35}
+  F6: {task: "Cartoon", scheduled_s: 114}
+nominal_rates_hz: {gaze: 60.0, face: 18.0, object: 12.5}
+
+# Children that may be the same person (same class and given name, ages not contradictory)
+# share one group; groups are never split across partitions or folds.
+locked_test:
+  fraction: 0.25
+  level: group
+  stratify_by: [class_label, age_band]
+  seed: 42
+
+cross_validation:
+  outer: {scheme: StratifiedGroupKFold, n_splits: 5, repeat_seeds: [42, 43, 44, 45, 46]}
+  inner: {scheme: StratifiedGroupKFold, n_splits: 4, seed: 42}
+
+feature_filter:                                # fitted inside each training fold
+  max_missing_fraction: 0.40
+  drop_constant: true
+
+information_sets:
+  ALL: [behaviour, quality, technical]
+  BEH: [behaviour]
+  QUAL: [quality, technical]
+primary_information_set: BEH
+
+metrics:
+  primary: roc_auc
+  secondary: [pr_auc, balanced_accuracy, f1, mcc, sensitivity, specificity, brier, ece]
+  decision_threshold: 0.5                      # fixed a priori; never tuned on evaluation data
+  ece: {n_bins: 5, strategy: quantile}
+
+statistics:
+  alpha: 0.05
+  bootstrap: {n_resamples: 2000, stratified: true, seed: 42}
+  permutation: {n_permutations: 1000, seed: 42}
+  multiplicity: {feature_tests: benjamini_hochberg, model_comparisons: holm}
+
+development_criteria:
+  component_retention: "delta_primary > 0 with paired-bootstrap 95% CI above 0, or win rate >= 0.80 over outer folds; or improvement of the target dimension with primary-metric loss <= epsilon"
+  epsilon_primary: 0.02
+  noninferiority_margin: 0.05
+
+quality_sensitivity:
+  gaze_validity_thresholds: [0.0, 0.3, 0.5, 0.7]
+  face_detection_thresholds: [0.0, 0.3, 0.5, 0.7]
+
+age_bands:
+  young: {label: "2–3", min: 2, max: 3}
+  older: {label: "4+", min: 4, max: 99}
+  missing_label: "n/r"

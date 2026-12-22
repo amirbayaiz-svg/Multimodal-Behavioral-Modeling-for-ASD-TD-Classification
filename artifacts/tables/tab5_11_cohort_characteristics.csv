@@ -1,0 +1,8 @@
+Characteristic,TD,ASD
+Children (n),47,52
+Development set / locked test set (n),34 / 13,39 / 13
+Age recorded (n),32,52
+"Age, years: median [Q1, Q3]; range","3.0 [3.0, 3.0]; 2–6","3.0 [2.0, 4.0]; 2–8"
+Age band 2–3 / 4+ / not recorded (n),29 / 3 / 15,34 / 18 / 0
+Recording sites (n),1,1
+"Quality composite: median [Q1, Q3]","0.94 [0.90, 0.95]","0.83 [0.73, 0.91]"

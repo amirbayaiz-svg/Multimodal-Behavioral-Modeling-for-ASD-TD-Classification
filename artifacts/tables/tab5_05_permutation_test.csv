@@ -1,0 +1,2 @@
+Model,Observed ROC-AUC,Permutations (n),Mean under permutation,97.5th percentile under permutation,Maximum under permutation,p
+Logistic regression (L2) [BEH],0.9537643207855974,1000,0.4968658594496681,0.6408067810457515,0.7234477124183006,0.000999000999000999

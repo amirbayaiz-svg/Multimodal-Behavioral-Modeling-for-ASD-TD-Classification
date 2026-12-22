@@ -1,0 +1,11 @@
+Problem and evidence,Decision,Fitted on,Alternative considered
+"Task-specific indicators are missing by design (NB01, Table 1.9)",Drop descriptors with > 40 % missing values,Training fold,Global filter on all data (rejected: uses evaluation sessions)
+"Group-dependent missingness of response and landmark descriptors (NB01, Table 1.10)",Median imputation; missing-indicator variant as sensitivity analysis,Training fold,Complete-case analysis (rejected: loses a quarter of ASD children)
+"Constant descriptors such as the F6 smile score (NB01, Table 1.16)",Drop descriptors without variation,Training fold,Keep (no information)
+"Different units and non-normal distributions (NB01, Table 1.13)","Standardisation for linear, kernel and distance models; none for trees",Training fold,"Rank or power transformation (not needed: associations are monotone, Section 2)"
+"7 % of values have robust z > 3.5, mostly in ASD sessions (NB01, Table 1.11)",No removal; shrinkage limits their leverage,n/a,Winsorisation (rejected: extreme values are real behaviour of low-compliance sessions)
+"Technical and quality descriptors act as recording proxies (NB01, Table 1.14; Table 2.4)",Three information sets; BEH is primary,Rule-based taxonomy,Single set with all descriptors (kept only as replication of the submission)
+"Behavioural descriptors share variance with quality (Table 2.1, Table 2.8)","Quality-only reference models and evaluation in quality-matched pairs (NB03, NB05)",Training fold,Excluding low-quality sessions (evaluated as sensitivity analysis)
+"Redundant and duplicated descriptors (Tables 2.6, 2.7)",Regularised models and a principal-component variant; importance per correlated cluster,Training fold,Manual removal of duplicates (rejected: arbitrary choice of survivor)
+Group sizes 39 ASD and 34 TD in the development set,Balanced class weights; threshold 0.5 fixed a priori,Training fold,Resampling (unnecessary for mild imbalance)
+"Possible re-recordings of the same child (NB01, Section 3)",Identity groups kept together in all splits,n/a,Child-level split (rejected: risk of identity leakage)

@@ -1,0 +1,15 @@
+channel,category
+x,behaviour
+y,behaviour
+validity,quality
+face_ok,quality
+head_yaw,behaviour
+head_pitch,behaviour
+smile_prob,behaviour
+au6,behaviour
+au12,behaviour
+center_x,stimulus
+center_y,stimulus
+object_visible,stimulus
+object_exploded,stimulus
+gaze_object_distance,behaviour

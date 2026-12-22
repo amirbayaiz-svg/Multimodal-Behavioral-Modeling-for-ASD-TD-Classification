@@ -1,0 +1,4 @@
+Factor,Level,TD (n),ASD (n),ROC-AUC [95 % CI],Errors (%)
+Age band (years),2–3,29,34,"0.956 [0.899, 0.994]",10.793650793650794
+Age band (years),4+,3,18,n/a,14.285714285714285
+Age band (years),n/r,15,0,n/a,13.333333333333334

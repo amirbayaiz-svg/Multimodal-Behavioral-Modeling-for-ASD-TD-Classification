@@ -1,0 +1,7 @@
+finding_id,notebook,section,finding,evidence,implication
+F3.1,03,3,"Strongest baseline on BEH: Logistic regression (L2), ROC-AUC 0.946 [0.901, 0.982], sensitivity 0.841, specificity 0.882, Brier 0.109, ECE 0.111.",Table 3.2,Reference model evaluated on the locked test set in NB05.
+F3.2,03,4,QUAL alone: ROC-AUC up to 0.927 (Extra trees); two quality rates alone 0.805; missing-value pattern alone 0.799; BEH − QUAL for the strongest baseline +0.054.,"Tables 3.3, 3.4; Figure 3.1",Discrimination must be reported together with a quality-only reference.
+F3.3,03,"3, 7",QDI of the strongest BEH baseline = 0.37; error rate 24.8 % / 9.6 % / 7.2 % in the highest / middle / lowest quality third.,"Tables 3.2, 3.9; Figure 3.3",Behavioural models inherit part of the quality dependence; discrimination is also reported in quality-matched pairs (NB05).
+F3.4,03,8,Quality-matched pairs (n = 18): ROC-AUC 0.892 evaluated vs 0.946 in all children.,Table 3.11,Matched-quality ROC-AUC is a pre-specified robustness dimension for NB05.
+F3.5,03,5,10 of 10 tuned baselines are not distinguishable from the strongest one (Holm); SD over folds 0.04; learning curve 0.925 → 0.946 from 40 % to 100 % of training children.,"Tables 3.5, 3.6; Figure 3.2",Capacity is not limiting; simple regularised models are sufficient.
+F3.6,03,9,Error correlation among the six strongest baselines 0.64–0.88; unweighted average ROC-AUC 0.951; oracle accuracy 94.0 %.,Table 3.12; Figure 3.4,Combining model families on the same descriptors offers little gain.

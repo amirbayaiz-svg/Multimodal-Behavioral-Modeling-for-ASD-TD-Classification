@@ -1,0 +1,5 @@
+Model,"ROC-AUC, all children","ROC-AUC [95 % CI], quality-matched pairs (n = 26)"
+Logistic regression (L2) [BEH],0.960392798690671,"0.946 [0.882, 0.991]"
+Logistic regression (L2) [ALL],0.972176759410802,"0.973 [0.929, 1.000]"
+Logistic regression (L2) [QUAL],0.9007774140752863,"0.840 [0.724, 0.952]"
+XGBoost [BEH],0.960229132569558,"0.921 [0.841, 0.978]"

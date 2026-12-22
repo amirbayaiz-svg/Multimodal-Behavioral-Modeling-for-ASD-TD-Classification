@@ -1,0 +1,215 @@
+feature,scope,descriptor,category,modality,missing_fraction_dev,eligible_dev,eligible_full_cohort
+F1_start_ms,F1,start_ms,technical,Timing and counts,0.0,True,True
+F1_end_ms,F1,end_ms,technical,Timing and counts,0.0,True,True
+F1_duration_ms,F1,duration_ms,technical,Timing and counts,0.0,True,True
+F1_gaze_valid_rate,F1,gaze_valid_rate,quality,Signal quality,0.0,True,True
+F1_face_ok_rate,F1,face_ok_rate,quality,Signal quality,0.0,True,True
+F1_aoi_latency_ms,F1,aoi_latency_ms,behaviour,Gaze,0.0136986301369863,True,True
+F1_aoi_dwell_ms,F1,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+F1_aoi_hits,F1,aoi_hits,behaviour,Gaze,0.0,True,True
+F1_aoi_switches,F1,aoi_switches,behaviour,Gaze,0.0,False,False
+F1_Rface,F1,Rface,quality,Signal quality,0.0,True,True
+F1_Gsteady,F1,Gsteady,behaviour,Gaze,0.0,True,True
+F1_Gfollow,F1,Gfollow,behaviour,Gaze,1.0,False,False
+F1_Treact_ms,F1,Treact_ms,behaviour,Response to name,1.0,False,False
+F1_Treact_norm,F1,Treact_norm,behaviour,Response to name,1.0,False,False
+F1_Shappy,F1,Shappy,behaviour,Facial expression,1.0,False,False
+F1_head_turn_latency_ms,F1,head_turn_latency_ms,behaviour,Response to name,1.0,False,False
+F1_head_left_ratio,F1,head_left_ratio,behaviour,Head pose,0.0,True,True
+F1_head_right_ratio,F1,head_right_ratio,behaviour,Head pose,0.0,True,True
+F1_balloon_pops,F1,balloon_pops,behaviour,Gaze,0.0,False,False
+F2_start_ms,F2,start_ms,technical,Timing and counts,0.0,True,True
+F2_end_ms,F2,end_ms,technical,Timing and counts,0.0,True,True
+F2_duration_ms,F2,duration_ms,technical,Timing and counts,0.0,True,True
+F2_gaze_valid_rate,F2,gaze_valid_rate,quality,Signal quality,0.0,True,True
+F2_face_ok_rate,F2,face_ok_rate,quality,Signal quality,0.0,True,True
+F2_aoi_latency_ms,F2,aoi_latency_ms,behaviour,Gaze,0.1780821917808219,True,True
+F2_aoi_dwell_ms,F2,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+F2_aoi_hits,F2,aoi_hits,behaviour,Gaze,0.0,True,True
+F2_aoi_switches,F2,aoi_switches,behaviour,Gaze,0.0,False,False
+F2_Rface,F2,Rface,quality,Signal quality,0.0,True,True
+F2_Gsteady,F2,Gsteady,behaviour,Gaze,1.0,False,False
+F2_Gfollow,F2,Gfollow,behaviour,Gaze,1.0,False,False
+F2_Treact_ms,F2,Treact_ms,behaviour,Response to name,0.1780821917808219,True,True
+F2_Treact_norm,F2,Treact_norm,behaviour,Response to name,0.1780821917808219,True,True
+F2_Shappy,F2,Shappy,behaviour,Facial expression,1.0,False,False
+F2_head_turn_latency_ms,F2,head_turn_latency_ms,behaviour,Response to name,0.2876712328767123,True,True
+F2_head_left_ratio,F2,head_left_ratio,behaviour,Head pose,0.0,True,True
+F2_head_right_ratio,F2,head_right_ratio,behaviour,Head pose,0.0,True,True
+F2_balloon_pops,F2,balloon_pops,behaviour,Gaze,0.0,False,False
+F3_start_ms,F3,start_ms,technical,Timing and counts,0.0,True,True
+F3_end_ms,F3,end_ms,technical,Timing and counts,0.0,True,True
+F3_duration_ms,F3,duration_ms,technical,Timing and counts,0.0,True,True
+F3_gaze_valid_rate,F3,gaze_valid_rate,quality,Signal quality,0.0,True,True
+F3_face_ok_rate,F3,face_ok_rate,quality,Signal quality,0.0,True,True
+F3_aoi_latency_ms,F3,aoi_latency_ms,behaviour,Gaze,0.0958904109589041,True,True
+F3_aoi_dwell_ms,F3,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+F3_aoi_hits,F3,aoi_hits,behaviour,Gaze,0.0,True,True
+F3_aoi_switches,F3,aoi_switches,behaviour,Gaze,0.0,False,False
+F3_Rface,F3,Rface,quality,Signal quality,0.0,True,True
+F3_Gsteady,F3,Gsteady,behaviour,Gaze,1.0,False,False
+F3_Gfollow,F3,Gfollow,behaviour,Gaze,0.0,True,True
+F3_Treact_ms,F3,Treact_ms,behaviour,Response to name,1.0,False,False
+F3_Treact_norm,F3,Treact_norm,behaviour,Response to name,1.0,False,False
+F3_Shappy,F3,Shappy,behaviour,Facial expression,1.0,False,False
+F3_head_turn_latency_ms,F3,head_turn_latency_ms,behaviour,Response to name,1.0,False,False
+F3_head_left_ratio,F3,head_left_ratio,behaviour,Head pose,0.0,True,True
+F3_head_right_ratio,F3,head_right_ratio,behaviour,Head pose,0.0,True,True
+F3_balloon_pops,F3,balloon_pops,behaviour,Gaze,0.0,False,False
+F4_start_ms,F4,start_ms,technical,Timing and counts,0.0,True,True
+F4_end_ms,F4,end_ms,technical,Timing and counts,0.0,True,True
+F4_duration_ms,F4,duration_ms,technical,Timing and counts,0.0,True,True
+F4_gaze_valid_rate,F4,gaze_valid_rate,quality,Signal quality,0.0,True,True
+F4_face_ok_rate,F4,face_ok_rate,quality,Signal quality,0.0,True,True
+F4_aoi_latency_ms,F4,aoi_latency_ms,behaviour,Gaze,0.2191780821917808,True,True
+F4_aoi_dwell_ms,F4,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+F4_aoi_hits,F4,aoi_hits,behaviour,Gaze,0.0,True,True
+F4_aoi_switches,F4,aoi_switches,behaviour,Gaze,0.0,False,False
+F4_Rface,F4,Rface,quality,Signal quality,0.0,True,True
+F4_Gsteady,F4,Gsteady,behaviour,Gaze,1.0,False,False
+F4_Gfollow,F4,Gfollow,behaviour,Gaze,1.0,False,False
+F4_Treact_ms,F4,Treact_ms,behaviour,Response to name,0.1095890410958904,True,True
+F4_Treact_norm,F4,Treact_norm,behaviour,Response to name,0.1095890410958904,True,True
+F4_Shappy,F4,Shappy,behaviour,Facial expression,1.0,False,False
+F4_head_turn_latency_ms,F4,head_turn_latency_ms,behaviour,Response to name,0.1506849315068493,True,True
+F4_head_left_ratio,F4,head_left_ratio,behaviour,Head pose,0.0,True,True
+F4_head_right_ratio,F4,head_right_ratio,behaviour,Head pose,0.0,True,True
+F4_balloon_pops,F4,balloon_pops,behaviour,Gaze,0.0,False,False
+F5_start_ms,F5,start_ms,technical,Timing and counts,0.0,True,True
+F5_end_ms,F5,end_ms,technical,Timing and counts,0.0,True,True
+F5_duration_ms,F5,duration_ms,technical,Timing and counts,0.0,True,True
+F5_gaze_valid_rate,F5,gaze_valid_rate,quality,Signal quality,0.0,True,True
+F5_face_ok_rate,F5,face_ok_rate,quality,Signal quality,0.0,True,True
+F5_aoi_latency_ms,F5,aoi_latency_ms,behaviour,Gaze,0.0410958904109589,True,True
+F5_aoi_dwell_ms,F5,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+F5_aoi_hits,F5,aoi_hits,behaviour,Gaze,0.0,True,True
+F5_aoi_switches,F5,aoi_switches,behaviour,Gaze,0.0,False,False
+F5_Rface,F5,Rface,quality,Signal quality,0.0,True,True
+F5_Gsteady,F5,Gsteady,behaviour,Gaze,1.0,False,False
+F5_Gfollow,F5,Gfollow,behaviour,Gaze,1.0,False,False
+F5_Treact_ms,F5,Treact_ms,behaviour,Response to name,1.0,False,False
+F5_Treact_norm,F5,Treact_norm,behaviour,Response to name,1.0,False,False
+F5_Shappy,F5,Shappy,behaviour,Facial expression,1.0,False,False
+F5_head_turn_latency_ms,F5,head_turn_latency_ms,behaviour,Response to name,1.0,False,False
+F5_head_left_ratio,F5,head_left_ratio,behaviour,Head pose,0.0,True,True
+F5_head_right_ratio,F5,head_right_ratio,behaviour,Head pose,0.0,True,True
+F5_balloon_pops,F5,balloon_pops,behaviour,Gaze,0.0,True,True
+F6_start_ms,F6,start_ms,technical,Timing and counts,0.0,True,True
+F6_end_ms,F6,end_ms,technical,Timing and counts,0.0,True,True
+F6_duration_ms,F6,duration_ms,technical,Timing and counts,0.0,True,True
+F6_gaze_valid_rate,F6,gaze_valid_rate,quality,Signal quality,0.0,True,True
+F6_face_ok_rate,F6,face_ok_rate,quality,Signal quality,0.0,True,True
+F6_aoi_latency_ms,F6,aoi_latency_ms,behaviour,Gaze,0.0,True,True
+F6_aoi_dwell_ms,F6,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+F6_aoi_hits,F6,aoi_hits,behaviour,Gaze,0.0,True,True
+F6_aoi_switches,F6,aoi_switches,behaviour,Gaze,0.0,False,False
+F6_Rface,F6,Rface,quality,Signal quality,0.0,True,True
+F6_Gsteady,F6,Gsteady,behaviour,Gaze,1.0,False,False
+F6_Gfollow,F6,Gfollow,behaviour,Gaze,1.0,False,False
+F6_Treact_ms,F6,Treact_ms,behaviour,Response to name,1.0,False,False
+F6_Treact_norm,F6,Treact_norm,behaviour,Response to name,1.0,False,False
+F6_Shappy,F6,Shappy,behaviour,Facial expression,0.0,False,False
+F6_head_turn_latency_ms,F6,head_turn_latency_ms,behaviour,Response to name,1.0,False,False
+F6_head_left_ratio,F6,head_left_ratio,behaviour,Head pose,0.0,True,True
+F6_head_right_ratio,F6,head_right_ratio,behaviour,Head pose,0.0,True,True
+F6_balloon_pops,F6,balloon_pops,behaviour,Gaze,0.0,False,False
+all_mean_start_ms,all_mean,start_ms,technical,Timing and counts,0.0,True,True
+all_std_start_ms,all_std,start_ms,technical,Timing and counts,0.0,True,True
+all_mean_end_ms,all_mean,end_ms,technical,Timing and counts,0.0,True,True
+all_std_end_ms,all_std,end_ms,technical,Timing and counts,0.0,True,True
+all_mean_duration_ms,all_mean,duration_ms,technical,Timing and counts,0.0,True,True
+all_std_duration_ms,all_std,duration_ms,technical,Timing and counts,0.0,True,True
+all_mean_gaze_valid_rate,all_mean,gaze_valid_rate,quality,Signal quality,0.0,True,True
+all_std_gaze_valid_rate,all_std,gaze_valid_rate,quality,Signal quality,0.0,True,True
+all_mean_face_ok_rate,all_mean,face_ok_rate,quality,Signal quality,0.0,True,True
+all_std_face_ok_rate,all_std,face_ok_rate,quality,Signal quality,0.0,True,True
+all_mean_aoi_latency_ms,all_mean,aoi_latency_ms,behaviour,Gaze,0.0,True,True
+all_std_aoi_latency_ms,all_std,aoi_latency_ms,behaviour,Gaze,0.0,True,True
+all_mean_aoi_dwell_ms,all_mean,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+all_std_aoi_dwell_ms,all_std,aoi_dwell_ms,behaviour,Gaze,0.0,True,True
+all_mean_aoi_hits,all_mean,aoi_hits,behaviour,Gaze,0.0,True,True
+all_std_aoi_hits,all_std,aoi_hits,behaviour,Gaze,0.0,True,True
+all_mean_aoi_switches,all_mean,aoi_switches,behaviour,Gaze,0.0,False,False
+all_std_aoi_switches,all_std,aoi_switches,behaviour,Gaze,0.0,False,False
+all_mean_Rface,all_mean,Rface,quality,Signal quality,0.0,True,True
+all_std_Rface,all_std,Rface,quality,Signal quality,0.0,True,True
+all_mean_Gsteady,all_mean,Gsteady,behaviour,Gaze,0.0,True,True
+all_std_Gsteady,all_std,Gsteady,behaviour,Gaze,1.0,False,False
+all_mean_Gfollow,all_mean,Gfollow,behaviour,Gaze,0.0,True,True
+all_std_Gfollow,all_std,Gfollow,behaviour,Gaze,1.0,False,False
+all_mean_Treact_ms,all_mean,Treact_ms,behaviour,Response to name,0.0410958904109589,True,True
+all_std_Treact_ms,all_std,Treact_ms,behaviour,Response to name,0.2465753424657534,True,True
+all_mean_Treact_norm,all_mean,Treact_norm,behaviour,Response to name,0.0410958904109589,True,True
+all_std_Treact_norm,all_std,Treact_norm,behaviour,Response to name,0.2465753424657534,True,True
+all_mean_Shappy,all_mean,Shappy,behaviour,Facial expression,0.0,False,False
+all_std_Shappy,all_std,Shappy,behaviour,Facial expression,1.0,False,False
+all_mean_head_turn_latency_ms,all_mean,head_turn_latency_ms,behaviour,Response to name,0.0958904109589041,True,True
+all_std_head_turn_latency_ms,all_std,head_turn_latency_ms,behaviour,Response to name,0.3424657534246575,True,True
+all_mean_head_left_ratio,all_mean,head_left_ratio,behaviour,Head pose,0.0,True,True
+all_std_head_left_ratio,all_std,head_left_ratio,behaviour,Head pose,0.0,True,True
+all_mean_head_right_ratio,all_mean,head_right_ratio,behaviour,Head pose,0.0,True,True
+all_std_head_right_ratio,all_std,head_right_ratio,behaviour,Head pose,0.0,True,True
+all_mean_balloon_pops,all_mean,balloon_pops,behaviour,Gaze,0.0,True,True
+all_std_balloon_pops,all_std,balloon_pops,behaviour,Gaze,0.0,True,True
+gaze_validity_rate,Session,gaze_validity_rate,quality,Signal quality,0.0,True,True
+gaze_x_std,Session,gaze_x_std,behaviour,Gaze,0.0,True,True
+gaze_y_std,Session,gaze_y_std,behaviour,Gaze,0.0,True,True
+gaze_speed_mean,Session,gaze_speed_mean,behaviour,Gaze,0.0,True,True
+gaze_speed_std,Session,gaze_speed_std,behaviour,Gaze,0.0,True,True
+gaze_object_distance_mean,Session,gaze_object_distance_mean,behaviour,Gaze,0.0,True,True
+gaze_object_distance_std,Session,gaze_object_distance_std,behaviour,Gaze,0.0,True,True
+gaze_object_distance_p25,Session,gaze_object_distance_p25,behaviour,Gaze,0.0,True,True
+gaze_object_distance_p75,Session,gaze_object_distance_p75,behaviour,Gaze,0.0,True,True
+gaze_object_hit_rate,Session,gaze_object_hit_rate,behaviour,Gaze,0.0,True,True
+gaze_object_hit_count,Session,gaze_object_hit_count,behaviour,Gaze,0.0,True,True
+face_ok_rate_raw,Session,face_ok_rate_raw,quality,Signal quality,0.0,True,True
+head_yaw_mean,Session,head_yaw_mean,behaviour,Head pose,0.0,True,True
+head_yaw_std,Session,head_yaw_std,behaviour,Head pose,0.0,True,True
+head_yaw_p90,Session,head_yaw_p90,behaviour,Head pose,0.0,True,True
+head_pitch_mean,Session,head_pitch_mean,behaviour,Head pose,0.0,True,True
+head_pitch_std,Session,head_pitch_std,behaviour,Head pose,0.0,True,True
+head_pitch_p90,Session,head_pitch_p90,behaviour,Head pose,0.0,True,True
+smile_prob_mean,Session,smile_prob_mean,behaviour,Facial expression,0.0,True,True
+smile_prob_std,Session,smile_prob_std,behaviour,Facial expression,0.0,True,True
+smile_prob_p90,Session,smile_prob_p90,behaviour,Facial expression,0.0,True,True
+au6_mean,Session,au6_mean,behaviour,Facial expression,0.0,True,True
+au6_std,Session,au6_std,behaviour,Facial expression,0.0,True,True
+au6_p90,Session,au6_p90,behaviour,Facial expression,0.0,True,True
+au12_mean,Session,au12_mean,behaviour,Facial expression,0.0,True,True
+au12_std,Session,au12_std,behaviour,Facial expression,0.0,True,True
+au12_p90,Session,au12_p90,behaviour,Facial expression,0.0,True,True
+smile_ratio_above_0p6,Session,smile_ratio_above_0p6,behaviour,Facial expression,0.0,False,False
+head_left_ratio_raw,Session,head_left_ratio_raw,behaviour,Head pose,0.0,True,True
+head_right_ratio_raw,Session,head_right_ratio_raw,behaviour,Head pose,0.0,True,True
+head_center_ratio_raw,Session,head_center_ratio_raw,behaviour,Head pose,0.0,True,True
+landmark_visibility_mean,Session,landmark_visibility_mean,quality,Signal quality,0.0,True,True
+landmark_presence_mean,Session,landmark_presence_mean,quality,Signal quality,0.0,True,True
+landmark_x_std,Session,landmark_x_std,behaviour,Face landmarks,0.0,True,True
+landmark_y_std,Session,landmark_y_std,behaviour,Face landmarks,0.0,True,True
+landmark_z_std,Session,landmark_z_std,behaviour,Face landmarks,0.0,True,True
+lm1_x_std,Session,lm1_x_std,behaviour,Face landmarks,0.4520547945205479,False,False
+lm1_y_std,Session,lm1_y_std,behaviour,Face landmarks,0.4520547945205479,False,False
+lm1_z_std,Session,lm1_z_std,behaviour,Face landmarks,0.4520547945205479,False,False
+lm33_x_std,Session,lm33_x_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm33_y_std,Session,lm33_y_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm33_z_std,Session,lm33_z_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm61_x_std,Session,lm61_x_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm61_y_std,Session,lm61_y_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm61_z_std,Session,lm61_z_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm199_x_std,Session,lm199_x_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm199_y_std,Session,lm199_y_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm199_z_std,Session,lm199_z_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm263_x_std,Session,lm263_x_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm263_y_std,Session,lm263_y_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm263_z_std,Session,lm263_z_std,behaviour,Face landmarks,0.4657534246575342,False,False
+lm291_x_std,Session,lm291_x_std,behaviour,Face landmarks,0.4520547945205479,False,False
+lm291_y_std,Session,lm291_y_std,behaviour,Face landmarks,0.4520547945205479,False,False
+lm291_z_std,Session,lm291_z_std,behaviour,Face landmarks,0.4520547945205479,False,False
+name_call_count,Session,name_call_count,technical,Timing and counts,0.0,False,False
+name_call_to_object_latency_mean,Session,name_call_to_object_latency_mean,technical,Timing and counts,0.0,True,True
+name_call_to_object_latency_std,Session,name_call_to_object_latency_std,technical,Timing and counts,0.0,True,True
+meta_count_gaze_samples,Session,meta_count_gaze_samples,technical,Timing and counts,0.0,True,True
+meta_count_face_samples,Session,meta_count_face_samples,technical,Timing and counts,0.0,True,True
+meta_count_face_landmarks,Session,meta_count_face_landmarks,technical,Timing and counts,0.0,True,True
+meta_count_object_samples,Session,meta_count_object_samples,technical,Timing and counts,0.0,True,True
+meta_count_events,Session,meta_count_events,technical,Timing and counts,0.0,True,True

@@ -1,0 +1,7 @@
+finding_id,notebook,section,finding,evidence,implication
+F5.1,05,1,"Locked test set (26 children): Logistic regression (L2) on behavioural descriptors ROC-AUC 0.988 [0.946, 1.000], sensitivity 1.000, specificity 0.769; quality and technical descriptors alone 0.834.","Tables 5.1, 5.2",1 of 22 ROC-AUC comparisons significant after Holm adjustment.
+F5.2,05,3,"Full cohort (99 children): ROC-AUC 0.960 [0.920, 0.990] (behavioural), 0.972 (all), 0.901 (quality and technical), 0.960 (XGBoost).","Tables 5.3, 5.4","Against XGBoost: comparable, non-inferior at δ = 0.05."
+F5.3,05,4,"Permutation test (1000 permutations): observed ROC-AUC 0.954, maximum under permutation 0.723, p < 0.001.",Table 5.5,The association between behavioural descriptors and group is not a product of the fitting procedure.
+F5.4,05,6,Quality-matched pairs (n = 26): ROC-AUC 0.946 (behavioural) vs 0.840 (quality and technical).,"Tables 5.7, 5.8",Behavioural against quality descriptors in matched pairs: better (95 % CI of Δ above 0).
+F5.5,05,5,"Age band 2–3 years: ROC-AUC 0.956 [0.899, 0.994].",Table 5.6,Subgroup estimates are descriptive; the cohort is too small for subgroup claims.
+F5.6,05,12,No public data set recorded under the same six-task protocol was found; external validation was not performed.,Table 5.13,Generalisation beyond this cohort is untested.

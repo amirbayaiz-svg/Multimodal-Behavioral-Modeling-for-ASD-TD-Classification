@@ -1,0 +1,6 @@
+Step,"Full cohort, n = 99 (submitted pipeline)","Development set, n = 73"
+Columns in the session table,224,224
+Numeric candidate descriptors (identifiers and metadata removed),214,214
+Fully missing descriptors,30,30
+After removing descriptors with > 40 % missing values,166,166
+After removing constant descriptors,149,149

@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+dataset/raw/
+dataset/restricted/
+artifacts/notebook_figures/
+artifacts/models/
+dataset/interim/
+dataset/splits/
+dataset/processed/sequence_summary_features.csv
+artifacts/oof_predictions/
+artifacts/predictions/
